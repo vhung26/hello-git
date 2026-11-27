@@ -1,2 +1,1 @@
-echo "# My Notes" > README.md
-git status
+# My Notes
